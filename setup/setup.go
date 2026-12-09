@@ -248,11 +248,9 @@ func (i *Installer) doInstall(mv Multiverse, installSource InstallSource) error 
 
 	log.Printf("Installing to (%s)", appDir)
 
-	healPath := fmt.Sprintf("archive,%s", archiveURL)
-
 	vc := pwr.ValidatorContext{
-		Consumer: consumer,
-		HealPath: healPath,
+		Consumer:    consumer,
+		HealArchive: pwr.OpenArchivePath(archiveURL),
 	}
 
 	log.Printf("Healing (%s)...", appDir)
