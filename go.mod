@@ -9,11 +9,11 @@ require (
 	github.com/gotk3/gotk3 v0.6.3
 	github.com/itchio/go-itchio v0.0.0-20260722142243-6e0c1ede75c4
 	github.com/itchio/headway v0.0.0-20251229214354-da882c8b5dd4
-	github.com/itchio/httpkit v0.0.0-20261014185922-adb72617054f
-	github.com/itchio/lake v0.0.0-20261014014703-e67ff2475ab7
+	github.com/itchio/httpkit v0.0.0-20261209005224-740cf4079914
+	github.com/itchio/lake v0.0.0-20261122050844-c3a57f1b367d
 	github.com/itchio/ox v0.0.0-20260212201121-1e6be0bfd382
-	github.com/itchio/savior v0.0.0-20261014002740-9a7f4832f631
-	github.com/itchio/wharf v0.0.0-20261014050436-8744bb1ea628
+	github.com/itchio/savior v0.0.0-20261209005940-c42114a0c2f4
+	github.com/itchio/wharf v0.0.0-20261209010016-9323c725fedc
 	github.com/lxn/walk v0.0.0-20191128110447-55ccb3a9f5c1
 	github.com/lxn/win v0.0.0-20191128105842-2da648fda5b4
 	github.com/mitchellh/go-ps v1.0.0
@@ -49,7 +49,6 @@ require (
 	github.com/itchio/arkive v0.0.0-20260428180635-32e8e9c72151 // indirect
 	github.com/itchio/dskompress v0.0.0-20190702113811-5e6f499be697 // indirect
 	github.com/itchio/kompress v0.0.0-20200301155538-5c2eecce9e51 // indirect
-	github.com/itchio/randsource v0.0.0-20260216215536-1b48147d46e5 // indirect
 	github.com/itchio/screw v0.0.0-20260221011136-e674b460b040 // indirect
 	github.com/jgallagher/gosaca v0.0.0-20130226042358-754749770f08 // indirect
 	github.com/klauspost/compress v1.19.2 // indirect
@@ -65,6 +64,6 @@ require (
 	golang.org/x/net v0.58.0 // indirect
 	golang.org/x/text v0.41.0 // indirect
 	golang.org/x/time v0.14.0 // indirect
-	google.golang.org/protobuf v1.36.11 // indirect
+	google.golang.org/protobuf v1.36.12 // indirect
 	gopkg.in/Knetic/govaluate.v3 v3.0.0 // indirect
 )

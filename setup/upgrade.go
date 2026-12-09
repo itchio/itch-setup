@@ -371,7 +371,7 @@ func (i *Installer) applyPatches(mv Multiverse, ls *localState, pp *patchPlan) e
 		targetPool := fspool.New(p.GetTargetContainer(), targetDir)
 		defer targetPool.Close()
 
-		bwl, err := bowl.NewFreshBowl(bowl.FreshBowlParams{
+		bwl, err := bowl.NewFreshBowl(ctx, bowl.FreshBowlParams{
 			TargetContainer: p.GetTargetContainer(),
 			TargetPool:      targetPool,
 			SourceContainer: p.GetSourceContainer(),
