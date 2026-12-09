@@ -18,7 +18,7 @@ jobs:
         go-version-file: 'go.mod'
 
     - name: Linux dependencies
-      run: sudo apt-get install -y libpango1.0-dev libpangocairo-1.0-0 libgdk-pixbuf2.0-dev libgtk-3-dev
+      run: sudo apt-get update && sudo apt-get install -y libpango1.0-dev libpangocairo-1.0-0 libgdk-pixbuf2.0-dev libgtk-3-dev
 
     - name: Run tests
       run: go test -v -count=1 -timeout 300s ./...
