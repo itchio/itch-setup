@@ -13,7 +13,7 @@ require (
 	github.com/itchio/lake v0.0.0-20261122050844-c3a57f1b367d
 	github.com/itchio/ox v0.0.0-20260212201121-1e6be0bfd382
 	github.com/itchio/savior v0.0.0-20261209005940-c42114a0c2f4
-	github.com/itchio/wharf v0.0.0-20261209010016-9323c725fedc
+	github.com/itchio/wharf v0.0.0-20261209025248-89fb2b39fca5
 	github.com/lxn/walk v0.0.0-20191128110447-55ccb3a9f5c1
 	github.com/lxn/win v0.0.0-20191128105842-2da648fda5b4
 	github.com/mitchellh/go-ps v1.0.0

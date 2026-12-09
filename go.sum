@@ -101,8 +101,8 @@ github.com/itchio/savior v0.0.0-20261209005940-c42114a0c2f4 h1:Hjn0S5eBosFFeAI4s
 github.com/itchio/savior v0.0.0-20261209005940-c42114a0c2f4/go.mod h1:KQnstRaJrIDHvF5CcRYN07H0uiFM2Ya2x+RDYxA2jeo=
 github.com/itchio/screw v0.0.0-20260221011136-e674b460b040 h1:2nzurbZLgBSqNyLlIuO2iClpivQ7L5DX75kvCMqZ9e0=
 github.com/itchio/screw v0.0.0-20260221011136-e674b460b040/go.mod h1:YwbHHVRIS/rkm1kHtab0wnYLWxiJXUdvr4oOYlv1dOA=
-github.com/itchio/wharf v0.0.0-20261209010016-9323c725fedc h1:JXib5dlJnJZfRz58bLkrKubDGtR6dLOHISwKonSduR0=
-github.com/itchio/wharf v0.0.0-20261209010016-9323c725fedc/go.mod h1:Shn6UHhBU5ocnMC7a9np87gJVqZoK3KYx8VF3HhxyrM=
+github.com/itchio/wharf v0.0.0-20261209025248-89fb2b39fca5 h1:6de5DJ0ykLjNhH26AM05anboiuTgOxVbNVlOuVjwCSk=
+github.com/itchio/wharf v0.0.0-20261209025248-89fb2b39fca5/go.mod h1:Shn6UHhBU5ocnMC7a9np87gJVqZoK3KYx8VF3HhxyrM=
 github.com/jgallagher/gosaca v0.0.0-20130226042358-754749770f08 h1:VlCjOBMvVsqr/L/w7k4CW8WEQog5Hj53CihNyYyvvo4=
 github.com/jgallagher/gosaca v0.0.0-20130226042358-754749770f08/go.mod h1:iU7U0LShC+6Wjkkymyl3dpCZyiDSGnY4N4DY+xt3yNg=
 github.com/klauspost/compress v1.7.1/go.mod h1:RyIbtBH6LamlWaDj8nUwkbUhJ87Yi3uG0guNDohfE1A=
